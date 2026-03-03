@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: slack
+
+snowflake:
+  url: jdbc:snowflake:MEQXDIS-GY12412.snowflakecomputing.com
+  user: indrajeetkandhare
+  password: Indrajeet@12345
+  warehouse: demo_wh
+  database: demo_db
+  schema: demo_schema
